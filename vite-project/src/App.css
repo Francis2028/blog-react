@@ -1,0 +1,58 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.home{
+text-align: center;
+margin: 20px
+}
+.home-info{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: normal;
+  padding-left: 30px;
+}
+.blog-updates{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding-left: 20px;
+}
+.blog-trends{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: normal;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding-left: 10px;
+}
+.blog-container{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  padding: 20px;
+  margin: 0 auto;
+}
+
+.blog-content h3{
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-bottom: 5px;
+  margin-top: 8px;
+
+}
+.blog-badge{
+  font-size: 16px;
+  font-weight: lighter;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+.blog-card img{
+  width: 100%;
+  height: 280PX;
+  object-fit: cover;
+}
+.blog-card:hover{
+  box-shadow: 0 4px 7px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
